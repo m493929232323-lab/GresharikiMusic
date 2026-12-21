@@ -35,7 +35,7 @@
         <dependency>
             <groupId>com.github.koca2000</groupId>
             <artifactId>NoteBlockAPI</artifactId>
-            <version>master-SNAPSHOT</version>
+            <version>1.7.0</version>
         </dependency>
 
     </dependencies>
