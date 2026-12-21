@@ -32,11 +32,12 @@
             <version>1.21-R0.1-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
-        <dependency>
-            <groupId>com.github.koca2000</groupId>
-            <artifactId>NoteBlockAPI</artifactId>
-            <version>1.6.3</version>
-        </dependency>
+          <dependency>
+    <groupId>com.github.koca2000</groupId>
+    <artifactId>NoteBlockAPI</artifactId>
+    <version>master-SNAPSHOT</version>
+</dependency>
+
     </dependencies>
 
     <build>
