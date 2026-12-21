@@ -25,10 +25,11 @@
 
     <dependencies>
         <!-- Замени ПОСТАВЬ_СВОЮ_ВЕРСИЮ на версию твоего сервера, например 1.21.4-R0.1-SNAPSHOT -->
+        
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>ПОСТАВЬ_СВОЮ_ВЕРСИЮ</version>
+            <version>1.21-R0.1-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
