@@ -1,0 +1,9 @@
+name: GresharikiMusic
+version: 1.0.0
+main: ru.greshariki.music.GresharikiMusic
+api-version: '1.21'
+depend: [NoteBlockAPI]
+commands:
+  music:
+    description: Музыкальное меню сервера
+    usage: /music
